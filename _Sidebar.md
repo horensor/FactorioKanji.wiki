@@ -1,0 +1,1 @@
+![](https://github.com/horensor/FactorioKanji/raw/master/factoriokanji128.png)
