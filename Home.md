@@ -2,6 +2,10 @@
 FactorioKanji についてのwikiです。
 主に履歴のリリースなどをしてきます。
 
+# Experimental Branch
+デフォルトでタスクトレイにアイコンを作らないように変更したFactorioKanjiのテストリリースを次のブランチでしています。よろしければお試しください。
+https://github.com/horensor/FactorioKanji/tree/FactorioKanjiTest03
+
 # サポート掲示板@したらば
 http://jbbs.shitaraba.net/bbs/read.cgi/game/59977/1480337641/
 ご意見ご要望など承ります。
@@ -16,6 +20,9 @@ http://jbbs.shitaraba.net/bbs/read.cgi/game/59977/1480337641/
 
 # Roadmap
 不具合というか諸々
+
+デフォルトでタスクトレイにアイコンを作らないように変更したFactorioKanjiのテストリリースを次のブランチでしています。よろしければお試しください。
+https://github.com/horensor/FactorioKanji/tree/FactorioKanjiTest03
 
 ## タスクトレイ重複問題
 タスクトレイにFactorioKanjiのアイコンが重複しているというご報告がありましたが、Windowsでタスクトレイ通知領域に表示するアイコンを設定するために表示したことのあるアイコンをOS側が記憶していて、実行元フォルダが異なっているだけで別のアプリとして認識されてしまい、さらに悪いことに、そのエントリーを消す方法はレジストリのクリア（ https://support.microsoft.com/ja-jp/help/882186 ）しかサポートされていません。
